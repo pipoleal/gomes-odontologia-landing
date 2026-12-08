@@ -1,9 +1,9 @@
 {
   "cleanUrls": true,
-  "redirects": [
-    { "source": "/", "destination": "/manutencao", "permanent": false }
-  ],
   "rewrites": [
-    { "source": "/preview-site", "destination": "/index" }
+    {
+      "source": "/preview-site",
+      "destination": "/index"
+    }
   ]
 }
